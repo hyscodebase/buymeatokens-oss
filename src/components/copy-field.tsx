@@ -65,7 +65,7 @@ export function CopyButton({
       </button>
       <span role="status" className="sr-only">{copied ? "Copied to clipboard." : ""}</span>
       {failed ? (
-        <span role="alert" className="absolute right-0 bottom-full z-10 mb-2 w-56 rounded-lg border border-red-200 bg-white px-3 py-2 text-left text-sm text-red-800 shadow-sm">
+        <span role="alert" className="absolute right-0 top-full z-10 mt-2 w-56 rounded-lg border border-red-200 bg-white px-3 py-2 text-left text-sm text-red-800 shadow-sm">
           Couldn’t copy. Please try again.
         </span>
       ) : null}
